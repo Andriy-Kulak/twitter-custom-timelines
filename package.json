@@ -1,0 +1,25 @@
+{
+  "name": "twitter-custom-timelines",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Generate anti-slop custom X timelines with xAI X Search.",
+  "bin": {
+    "twitter-custom-timelines": "./dist/cli.js",
+    "tct": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "run": "node dist/cli.js run",
+    "dry-run": "node dist/cli.js run --dry-run",
+    "estimate-cost": "node dist/cli.js estimate-cost"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.17",
+    "typescript": "^5.8.3"
+  }
+}

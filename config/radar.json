@@ -1,0 +1,43 @@
+{
+  "name": "AI Growth Operators Emerging Voices Radar",
+  "description": "Find under-discovered people sharing concrete, non-slop work about AI marketing, AI video generation, growth automation, Claude Code, Codex, and agentic workflows.",
+  "topics": [
+    "AI marketing systems and creative testing",
+    "AI video pattern generation, prompt craft, editing workflows, and ad variants",
+    "growth marketing automation with AI agents",
+    "Claude Code, Codex, Cursor, and agent workflows for marketing or business automation",
+    "founder-led distribution systems, content ops, landing page iteration, and funnel automation"
+  ],
+  "must_have_signals": [
+    "Shares concrete implementation details, screenshots, repos, prompts, code, automations, metrics, or before/after examples",
+    "Shows original experiments or workflows rather than summarizing AI news",
+    "Has useful taste in creative direction, growth loops, or operational automation",
+    "Teaches through real artifacts, not generic advice"
+  ],
+  "exclude_patterns": [
+    "10 AI tools to 10x your life",
+    "generic AI news summaries",
+    "affiliate listicles",
+    "prompt-pack sellers with no concrete examples",
+    "course funnels disguised as threads",
+    "motivational AI takes",
+    "engagement bait threads",
+    "accounts mostly reposting other creators"
+  ],
+  "excluded_x_handles": [],
+  "trusted_reference_handles": [
+    "dabitt3",
+    "levelsio",
+    "jasonfried",
+    "swyx",
+    "karpathy",
+    "linuz90"
+  ],
+  "search_strategy": {
+    "lookback_days": 14,
+    "max_candidates": 12,
+    "min_view_count": 1000,
+    "enable_image_understanding": true,
+    "enable_video_understanding": false
+  }
+}
